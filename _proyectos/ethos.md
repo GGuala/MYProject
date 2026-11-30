@@ -60,9 +60,9 @@ galeria:
   pie_en: Ethos, 2024. Room render.
 - tipo: render
   src: /img/ethos/total03.webp
-  alt: 'Ethos — render de sala con la pared de texto de la muestra y las tres piezas en el muro'
+  alt: 'Ethos — render de sala con la pared de texto y las tres piezas en el muro'
   pie: Ethos, 2024. Render de sala.
-  alt_en: 'Ethos — room render showing the exhibition text wall and the three pieces on the wall'
+  alt_en: 'Ethos — room render showing the text wall and the three pieces on the wall'
   pie_en: Ethos, 2024. Room render.
 - tipo: obra
   src: /img/ethos/001.webp

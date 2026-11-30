@@ -17,11 +17,11 @@ texto: |-
 
   La instalación ocupa un espacio físico con componentes que no son meramente decorativos — hay sistemas, hay lógica de funcionamiento, hay restricciones técnicas que la obra no esconde sino que incorpora como parte de su lenguaje. Las decisiones de ingeniería son aquí decisiones formales: la manera en que un mecanismo se sostiene o falla es parte de lo que la pieza dice.
 
-  El espacio que genera *Estación N°3* no es neutro. Está construido para que quien lo atraviesa llegue a otro estado que al que entró — no a través de narrativa explícita sino a través de la experiencia directa del entorno: la escala, la textura del sonido, la forma en que la luz se distribuye o se niega. Las instalaciones inmersivas trabajan con el cuerpo antes de trabajar con el intelecto, y eso es una elección técnica tanto como conceptual.
+  El espacio que genera *Estación N°3* no es neutro. Está construido para que quien lo atraviesa llegue a un estado distinto del que tenía al entrar — no a través de narrativa explícita sino a través de la experiencia directa del entorno: la escala, la textura del sonido, la forma en que la luz se distribuye o se niega. Las instalaciones inmersivas trabajan con el cuerpo antes de trabajar con el intelecto, y eso es una elección técnica tanto como conceptual.
 
   El nombre de la obra no es una metáfora. Es un marcador: este es un punto en una secuencia. Hay algo antes y habrá algo después. La estación no es el destino — es el lugar donde el tránsito se vuelve visible.
 
-  La robótica, los entornos inmersivos, los problemas de ingeniería en contextos artísticos: para este trabajo, son la parte interesante. Las restricciones son el material.
+  Los entornos inmersivos, los problemas de ingeniería en contextos artísticos: para este trabajo, son la parte interesante. Las restricciones son el material.
 texto_en: |-
   *Estación N°3* begins where the idea that art and engineering solve different problems ends.
 
@@ -31,7 +31,7 @@ texto_en: |-
 
   The title is not a metaphor. It is a marker: this is one point in a sequence. There is something before and there will be something after. The station is not the destination — it is the place where transit becomes visible.
 
-  Robotics, immersive environments, engineering problems in artistic contexts: for this work, they are the interesting part. Constraints are the material.
+  Immersive environments, engineering problems in artistic contexts: for this work, they are the interesting part. Constraints are the material.
 ficha:
   tipo: Instalación espacial — entorno inmersivo
   tipo_en: Spatial installation — immersive environment
