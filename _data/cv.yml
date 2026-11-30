@@ -22,15 +22,26 @@ grupos:
   - anio: '2022'
     titulo: Cuando el corazón late como un martillo
     lugar: LATU
-  - anio: '2022'
-    titulo: Espacio Ciencia
-    lugar: LATU
   - anio: '2019'
     titulo: La Mostra
     lugar: Universidad ORT
   - anio: '2018'
     titulo: OGNAT
     lugar: Universidad ORT
+- nombre: Trabajos
+  entradas:
+  - anio: 2021–actualidad
+    anio_en: 2021–present
+    titulo: Diseñador
+    titulo_en: Designer
+  - anio: '2022'
+    titulo: Instalaciones interactivas (freelance)
+    lugar: Espacio Ciencia, LATU
+    titulo_en: Interactive installations (freelance)
+  - anio: 2021–2022
+    titulo: Técnico de visuales
+    lugar: Magma Futura
+    titulo_en: Visuals technician
 - nombre: Residencias
 - nombre: Formación artística
   entradas:

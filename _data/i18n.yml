@@ -43,7 +43,7 @@ en:
   tipos_registro: { proceso: process, prueba: test, muestra: show, convocatoria: open call, lectura: reading, otro: other }
   tipos_edicion: { "Impresión": Print, "Libro de artista": Artist book, "Pieza pequeña": Small piece, "Fanzine": Zine, "Otro": Other }
   hilos: { "La pausa": The pause, "La forma de lo divino": The shape of the divine, "Lo efímero": The ephemeral }
-  cv_grupos: { "Exhibiciones": Exhibitions, "Convocatorias y premios": Open calls and awards, "Residencias": Residencies, "Formación artística": Artistic training, "Formación académica": Education, "Prensa": Press }
+  cv_grupos: { "Exhibiciones": Exhibitions, "Trabajos": Work, "Convocatorias y premios": Open calls and awards, "Residencias": Residencies, "Formación artística": Artistic training, "Formación académica": Education, "Prensa": Press }
   cv:
     titulo: CV
     descargar: Download CV (PDF)
@@ -110,7 +110,7 @@ es:
   tipos_registro: { proceso: proceso, prueba: prueba, muestra: muestra, convocatoria: convocatoria, lectura: lectura, otro: otro }
   tipos_edicion: { "Impresión": Impresión, "Libro de artista": Libro de artista, "Pieza pequeña": Pieza pequeña, "Fanzine": Fanzine, "Otro": Otro }
   hilos: { "La pausa": La pausa, "La forma de lo divino": La forma de lo divino, "Lo efímero": Lo efímero }
-  cv_grupos: { "Exhibiciones": Exhibiciones, "Convocatorias y premios": Convocatorias y premios, "Residencias": Residencias, "Formación artística": Formación artística, "Formación académica": Formación académica, "Prensa": Prensa }
+  cv_grupos: { "Exhibiciones": Exhibiciones, "Trabajos": Trabajos, "Convocatorias y premios": Convocatorias y premios, "Residencias": Residencias, "Formación artística": Formación artística, "Formación académica": Formación académica, "Prensa": Prensa }
   cv:
     titulo: CV
     descargar: Descargar CV (PDF)

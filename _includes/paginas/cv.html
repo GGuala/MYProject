@@ -30,7 +30,7 @@
       {%- if x.proyecto -%}{%- assign obra = site.proyectos | where: "slug", x.proyecto | first -%}{%- endif -%}
       {%- capture x_titulo -%}{% include t.html o=x c="titulo" %}{%- endcapture -%}
     <li>
-      <span class="cv-anio">{{ x.anio }}</span>
+      <span class="cv-anio">{% include t.html o=x c="anio" %}</span>
       <span>{{ x_titulo }}{% if x.lugar %} <span class="cv-lugar">— {% include t.html o=x c="lugar" %}</span>{% endif %}{% if obra and obra.titulo != x.titulo %} <span class="cv-lugar">— {{ L.con }} <a href="{{ base }}{{ obra.url }}"><em>{{ obra.titulo }}</em></a></span>{% elsif obra %} <a href="{{ base }}{{ obra.url }}" class="cv-lugar">→</a>{% endif %}</span>
     </li>
     {%- endfor %}

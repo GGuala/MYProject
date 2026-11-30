@@ -54,7 +54,7 @@
         {%- for x in g.entradas %}
           {%- assign obra = nil -%}
           {%- if x.proyecto -%}{%- assign obra = site.proyectos | where: "slug", x.proyecto | first -%}{%- endif -%}
-        <li><span class="anio">{{ x.anio }}</span><span>{% include t.html o=x c="titulo" %}{% if x.lugar %} <span class="lugar">— {% include t.html o=x c="lugar" %}</span>{% endif %}{% if obra and obra.titulo != x.titulo %} <span class="lugar">— {{ L.con }} <em>{{ obra.titulo }}</em></span>{% endif %}</span></li>
+        <li><span class="anio">{% include t.html o=x c="anio" %}</span><span>{% include t.html o=x c="titulo" %}{% if x.lugar %} <span class="lugar">— {% include t.html o=x c="lugar" %}</span>{% endif %}{% if obra and obra.titulo != x.titulo %} <span class="lugar">— {{ L.con }} <em>{{ obra.titulo }}</em></span>{% endif %}</span></li>
         {%- endfor %}
       </ul>
     </section>
