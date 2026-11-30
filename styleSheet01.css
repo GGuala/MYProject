@@ -570,6 +570,14 @@ footer span {
   nav { padding: 24px 28px; }
   nav::after { left: 28px; right: 28px; }
   #hero { padding: 0 28px 64px; }
+  /* El GIF es 1920×1080 con la figura al centro: en pantallas angostas, recortarlo
+     desde arriba a la izquierda dejaba la figura fuera de cuadro. */
+  .hero-scan-img { object-fit: cover; object-position: 43% 50%; }
+  .hero-scan-fade {
+    background:
+      linear-gradient(to top, var(--bg) 0%, transparent 55%),
+      linear-gradient(to bottom, var(--bg) 0%, transparent 20%);
+  }
   section { padding: 80px 28px; }
   section + section::before { left: 28px; right: 28px; }
   .work-inner { grid-template-columns: 1fr; }
