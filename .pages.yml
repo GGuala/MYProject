@@ -434,6 +434,10 @@ content:
         label: Año
         type: string
         description: 'Ej.: 2024 o 2023–2024'
+      - name: anio_en
+        label: Año (EN)
+        type: string
+        description: 'Solo si cambia en inglés, ej.: 2021–present'
       - name: titulo
         label: Título
         type: string

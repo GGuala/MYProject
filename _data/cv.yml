@@ -30,6 +30,10 @@ grupos:
     lugar: Universidad ORT
 - nombre: Trabajos
   entradas:
+  - anio: 2021–actualidad
+    anio_en: 2021–present
+    titulo: Diseñador
+    titulo_en: Designer
   - anio: '2022'
     titulo: Instalaciones interactivas (freelance)
     lugar: Espacio Ciencia, LATU
