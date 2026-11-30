@@ -418,6 +418,7 @@ content:
       options:
         values:
         - Exhibiciones
+        - Trabajos
         - Convocatorias y premios
         - Residencias
         - Formación artística
