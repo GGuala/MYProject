@@ -2,7 +2,7 @@
 published: true
 destacado: true
 orden: 2
-imagen_home: /cementerio/gif.gif
+imagen_home: /img/cementerio/gif.gif
 titulo: Cementerio
 estado: inedito
 anios: '2024'
