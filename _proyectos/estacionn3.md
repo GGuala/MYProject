@@ -1,7 +1,7 @@
 ---
 destacado: true
 orden: 3
-imagen_home: /estacionn3/gif.gif
+imagen_home: /img/estacionn3/gif.gif
 titulo: Estación N°3
 estado: exhibido
 anios: '2024'
@@ -9,7 +9,7 @@ descripcion: 'Estación N°3 (2024): instalación espacial inmersiva de Nicolás
 descripcion_en: 'Estación N°3 (2024): immersive spatial installation by Nicolás Guala, where engineering decisions are formal decisions. Procesa Génesis, Montevideo.'
 resumen: 'Estación N°3 (2024) es una instalación espacial inmersiva en la que las decisiones de ingeniería son decisiones formales. Se exhibió en Procesa Génesis, Sagrado Estudio, Montevideo.'
 resumen_en: 'Estación N°3 (2024) is an immersive spatial installation in which engineering decisions are formal decisions. It was exhibited at Procesa Génesis, Sagrado Estudio, Montevideo.'
-imagen: /estacionn3/gif.gif
+imagen: /img/estacionn3/gif.gif
 imagen_alt: Estación N°3 — Nicolás Guala, 2024
 imagen_alt_en: Estación N°3 — Nicolás Guala, 2024
 texto: |-

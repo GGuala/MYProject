@@ -3,7 +3,7 @@ published: true
 titulo: Ethos
 destacado: true
 orden: 1
-imagen_home: /img/untitle3d.png
+imagen_home: /img/ethos/gif.gif
 adquirible: false
 estado: exhibido
 anios: "2023"
