@@ -6,7 +6,7 @@ orden: 1
 imagen_home: /img/untitle3d.png
 adquirible: false
 estado: exhibido
-anios: "2024"
+anios: "2023"
 medios:
   - Escultura
   - Impresión 3D
