@@ -16,26 +16,26 @@ medios_en:
 hilos:
   - La forma de lo divino
 descripcion: >-
-  Ethos (2024): instalación escultórica de Nicolás Guala. Tres piezas en
+  Ethos (2023): instalación escultórica de Nicolás Guala. Tres piezas en
   impresión 3D PLA y aerosol sobre la imagen de la divinidad como constructo.
 descripcion_en: >-
-  Ethos (2024): sculptural installation by Nicolás Guala. Three 3D-printed PLA
+  Ethos (2023): sculptural installation by Nicolás Guala. Three 3D-printed PLA
   and spray-paint pieces about the image of divinity as a construct.
 resumen: >-
-  Ethos (2024) es una instalación escultórica de tres piezas, impresas en 3D en
+  Ethos (2023) es una instalación escultórica de tres piezas, impresas en 3D en
   PLA y terminadas con aerosol, sobre la imagen de la divinidad como constructo.
   Todavía no fue exhibida. Las capas del filamento quedan a la vista como
   registro del proceso.
 resumen_en: >-
-  Ethos (2024) is a sculptural installation of three pieces, 3D-printed in PLA
+  Ethos (2023) is a sculptural installation of three pieces, 3D-printed in PLA
   and finished with spray paint, about the image of divinity as a construct. It
   has not been exhibited yet. The filament layers stay visible as a record of
   the process.
 imagen: /img/ethos/total01.webp
-imagen_alt: Ethos — vista general de la instalación, Nicolás Guala, 2024
-imagen_alt_en: Ethos — general view of the installation, Nicolás Guala, 2024
-imagen_pie: Ethos, 2024. Render de sala.
-imagen_pie_en: Ethos, 2024. Room render.
+imagen_alt: Ethos — vista general de la instalación, Nicolás Guala, 2023
+imagen_alt_en: Ethos — general view of the installation, Nicolás Guala, 2023
+imagen_pie: Ethos, 2023. Render de sala.
+imagen_pie_en: Ethos, 2023. Room render.
 texto: >-
   *Ethos* parte de una pregunta que no tiene respuesta cómoda: ¿qué forma adopta
   la divinidad cuando se la despoja de toda su iconografía heredada?
@@ -110,14 +110,14 @@ galeria:
     alt_en: >-
       Ethos — room render: red branching piece and white textured piece on the
       wall of an exhibition room
-    pie: Ethos, 2024. Render de sala.
-    pie_en: Ethos, 2024. Room render.
+    pie: Ethos, 2023. Render de sala.
+    pie_en: Ethos, 2023. Room render.
   - tipo: render
     src: /img/ethos/total03.webp
     alt: Ethos — render de sala con la pared de texto y las tres piezas en el muro
     alt_en: Ethos — room render showing the text wall and the three pieces on the wall
-    pie: Ethos, 2024. Render de sala.
-    pie_en: Ethos, 2024. Room render.
+    pie: Ethos, 2023. Render de sala.
+    pie_en: Ethos, 2023. Room render.
   - tipo: obra
     src: /img/ethos/001.webp
     alt: >-
@@ -126,8 +126,8 @@ galeria:
     alt_en: >-
       Ethos — detail of the yellow 3D-printed piece, showing its porous texture
       and visible layers
-    pie: Ethos, 2024. Detalle.
-    pie_en: Ethos, 2024. Detail.
+    pie: Ethos, 2023. Detalle.
+    pie_en: Ethos, 2023. Detail.
   - tipo: obra
     src: /img/ethos/002.webp
     alt: >-
@@ -136,8 +136,8 @@ galeria:
     alt_en: >-
       Ethos — detail of the red 3D-printed piece, with the filament layers
       visible
-    pie: Ethos, 2024. Detalle.
-    pie_en: Ethos, 2024. Detail.
+    pie: Ethos, 2023. Detalle.
+    pie_en: Ethos, 2023. Detail.
   - tipo: obra
     src: /img/ethos/003.webp
     alt: >-
@@ -146,6 +146,6 @@ galeria:
     alt_en: >-
       Ethos — detail of the red piece with its finger-like extensions, front
       view
-    pie: Ethos, 2024. Detalle.
-    pie_en: Ethos, 2024. Detail.
+    pie: Ethos, 2023. Detalle.
+    pie_en: Ethos, 2023. Detail.
 ---
