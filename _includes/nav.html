@@ -3,7 +3,7 @@
 {%- assign r_cv = base | append: "/cv/" -%}
 {%- assign r_adq = base | append: "/adquirir/" -%}
 <nav>
-  <a href="{{ base }}/" aria-label="Guala"><img id="logoGuala" src="/text.png" alt="Guala" /></a>
+  <a href="{{ base }}/" aria-label="Guala"><img id="logoGuala" src="/text.png" alt="Guala" width="138" height="75" decoding="async" /></a>
   <div class="nav-links">
     <a href="{{ base }}/#works" class="nav-cta">{{ L.nav.obra }}</a>
     <a href="{{ r_info }}" class="nav-cta{% if ruta == r_info %} is-activo{% endif %}"{% if ruta == r_info %} aria-current="page"{% endif %}>{{ L.nav.info }}</a>
