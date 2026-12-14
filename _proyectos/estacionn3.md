@@ -91,7 +91,7 @@ galeria:
     alt: "Mesa con la obra colectiva "
     alt_en: "Table with collectibe work of arts "
   - tipo: vista de sala
-    src: /img/EstacionN3 (2).jpeg
+    src: /img/estacionn3-2.webp
     alt: Detalle de la mesa
     alt_en: Detaile of the table
 exhibiciones:
