@@ -24,6 +24,7 @@
 <html lang="{{ lang }}">
   <head>
     <meta charset="UTF-8" />
+    {% include gtm-head.html %}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ titulo }} — Nicolás Guala{% if medio_principal %} | {{ medio_principal }}{% endif %}{% if obra.anios %} {{ obra.anios }}{% endif %}</title>
     {%- if descripcion != "" %}
@@ -59,6 +60,7 @@
     </script>
   </head>
   <body>
+    {% include gtm-body.html %}
     {% include nav.html %}
 
     <main class="proyecto{% if protegido %} es-protegido{% endif %}">

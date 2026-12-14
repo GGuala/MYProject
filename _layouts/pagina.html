@@ -4,6 +4,7 @@
 <html lang="{{ lang }}">
   <head>
     <meta charset="UTF-8" />
+    {% include gtm-head.html %}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ page.titulo }} — Nicolás Guala</title>
     {%- if page.descripcion %}
@@ -33,6 +34,7 @@
     </script>
   </head>
   <body>
+    {% include gtm-body.html %}
     {% include nav.html %}
 
     <main class="proyecto">

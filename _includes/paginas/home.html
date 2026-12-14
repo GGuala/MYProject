@@ -9,6 +9,7 @@
   <head>
     <title>{{ seo_titulo }}</title>
     <meta charset="UTF-8" />
+    {% include gtm-head.html %}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="{{ seo_desc | escape }}" />
     <link rel="canonical" href="{{ site.url }}{{ ruta }}" />
@@ -35,6 +36,7 @@
     </script>
   </head>
   <body>
+    {% include gtm-body.html %}
 
 
     <!-- NAV -->
