@@ -94,6 +94,15 @@ galeria:
     src: /img/estacionn3-2.webp
     alt: Detalle de la mesa
     alt_en: Detaile of the table
+videos:
+  - url: https://youtube.com/shorts/Ls9595Zp_H8
+    tipo: registro
+    pie: "Registro de la obra "
+    pie_en: Register of the piece
+  - url: https://youtube.com/shorts/B8k5bDPEB14
+    tipo: registro
+    pie: Registro de la obra
+    pie_en: "Register of the pieces "
 exhibiciones:
   - anio: "2024"
     titulo: Estación N°3
