@@ -19,10 +19,10 @@
     <meta property="og:url" content="{{ site.url }}{{ ruta }}" />
     <meta property="og:locale" content="{% if lang == 'es' %}es_UY{% else %}en_US{% endif %}" />
     <link rel="icon" href="/box01.ico" type="image/x-icon" />
+    <link rel="preload" as="image" href="/Yo01-poster.webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&display=swap" rel="stylesheet" />
     <link href="/styleSheet01.css" rel="stylesheet" />
     <meta name="robots" content="index, follow, noimageai" />
     {% include persona-jsonld.html %}
@@ -45,7 +45,9 @@
     <section id="hero">
       <div class="hero-bg"></div>
       <div class="hero-scan">
-        <img src="/Yo01.gif" alt="" class="hero-scan-img" />
+        <video class="hero-scan-img" autoplay muted loop playsinline preload="auto" poster="/Yo01-poster.webp" width="1920" height="1080" aria-hidden="true">
+          <source src="/Yo01.mp4" type="video/mp4" />
+        </video>
         <div class="hero-scan-fade"></div>
       </div>
       <p class="hero-index" style="text-align: center;">{{ a.nombre }}</p>
@@ -76,7 +78,7 @@
           {%- endfor %}
         </div>
         <div class="work-image">
-          <img src="{{ h.que_hago.imagen | default: '/img/home/working.webp' }}" alt="{% include t.html o=h.que_hago c="imagen_alt" esc=true %}" class="work-img">
+          <img src="{{ h.que_hago.imagen | default: '/img/home/working.webp' }}" alt="{% include t.html o=h.que_hago c="imagen_alt" esc=true %}" class="work-img" loading="lazy" decoding="async">
         </div>
       </div>
     </section>
