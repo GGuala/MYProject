@@ -68,6 +68,7 @@ en:
     mail_general: acquiring a work
   home:
     bio_link: bio and statement →
+    guala_link: why Guala? →
 
 es:
   code: es
@@ -135,3 +136,4 @@ es:
     mail_general: adquirir una obra
   home:
     bio_link: bio y statement →
+    guala_link: ¿por qué Guala? →

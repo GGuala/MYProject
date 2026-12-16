@@ -32,7 +32,8 @@
 <section class="p-modulo p-faq">
   <h2 class="p-label">{{ L.secciones.faq }}</h2>
   {%- for f in a.faq %}
-  <h3>{% include t.html o=f c="pregunta" %}</h3>
+  {%- capture _ancla -%}{{ f.pregunta_en | default: f.pregunta | slugify }}{%- endcapture %}
+  <h3 id="{{ _ancla }}">{% include t.html o=f c="pregunta" %}</h3>
   {%- capture _r -%}{% include t.html o=f c="respuesta" %}{%- endcapture %}
   {{ _r | replace: "$base", base | markdownify }}
   {%- endfor %}
