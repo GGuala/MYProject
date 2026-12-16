@@ -101,7 +101,7 @@
         {%- for t in _col %}
         <p class="about-text">{{ t | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
         {%- endfor %}
-        <p class="about-detail">{% include t.html o=h.sobre_mi c="detalle" %} · <a href="{{ base }}/info/" class="about-mas">{{ L.home.bio_link }}</a></p>
+        <p class="about-detail">{% include t.html o=h.sobre_mi c="detalle" %} · <a href="{{ base }}/info/" class="about-mas">{{ L.home.bio_link }}</a> · <a href="{{ base }}/info/#why-guala" class="about-mas">{{ L.home.guala_link }}</a></p>
       </div>
     </section>
 
