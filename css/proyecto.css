@@ -211,13 +211,11 @@
 
 /* adquirir: tarjetas de obra disponible y de ediciones */
 .card-link { display: flex; flex-direction: column; gap: 10px; color: var(--white); text-decoration: none; }
-.card-consulta { align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; font-weight: 400; color: var(--white); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.22); }
-.card-consulta:hover { border-color: var(--white); }
 .ediciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; }
 .edicion { display: flex; flex-direction: column; gap: 16px; }
 .edicion-img { aspect-ratio: 4 / 5; background: var(--surface); overflow: hidden; border-radius: 20px; }
 .edicion-img img { width: 100%; height: 100%; object-fit: cover; }
-.edicion-info { display: flex; flex-direction: column; gap: 10px; }
+.edicion-info { display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .edicion-titulo { font-family: var(--serif), Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.15; }
 .edicion-obra { font-size: 14px; color: var(--grey1); }
 .edicion-obra a { color: var(--white); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.22); }
@@ -230,6 +228,15 @@
 .edicion-thumb:hover, .edicion-thumb:focus-visible { opacity: 1; }
 .edicion-thumb.is-activa { opacity: 1; border-color: var(--white); }
 .p-header .btn-principal { margin-top: 8px; }
+/* tarjetas de Adquirir: mismo alto por fila, botón anclado abajo y alineado con el texto */
+.relacionados--adquirir { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; }
+.relacionados--adquirir .card { gap: 16px; }
+.relacionados--adquirir .card-link { flex: 1; gap: 10px; }
+.relacionados--adquirir .card-img { border-radius: 20px; }
+.card-accion { margin-top: auto; padding-top: 14px; }
+.card-accion .btn-card { margin-top: 0; width: 100%; justify-content: space-between; }
+.adquirir-cierre { display: flex; flex-direction: column; gap: 8px; }
+.adquirir-cierre .p-bio { margin: 0; }
 
 /* ── Preguntas y respuestas (/info/) ── */
 .p-faq h3 { font-size: 18px; font-weight: 500; margin: 32px 0 8px; color: var(--grey1); scroll-margin-top: 110px; }
