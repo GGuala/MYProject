@@ -240,7 +240,7 @@
 .edicion .ficha--mini dt { margin-top: 12px; }
 .edicion .ficha--mini dt:first-child { margin-top: 0; }
 .edicion .ficha--mini dd { margin-top: 2px; text-align: left; }
-.card-accion .btn-card { margin-top: 0; width: 100%; justify-content: space-between; }
+.card-accion .btn-card { margin-top: 0; width: 100%; justify-content: center; }
 .adquirir-cierre { display: flex; flex-direction: column; gap: 8px; }
 .adquirir-cierre .p-bio { margin: 0; }
 
