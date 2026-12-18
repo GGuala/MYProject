@@ -36,7 +36,7 @@
     {% include gtm-body.html %}
     {% include nav.html %}
 
-    <main class="proyecto">
+    <main class="proyecto{% if page.ancho %} proyecto--ancho{% endif %}">
       {{ content }}
     </main>
 

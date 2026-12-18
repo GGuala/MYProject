@@ -42,7 +42,7 @@
 {%- if ediciones.size > 0 %}
 <section class="p-modulo">
   <h2 class="p-label">{{ L.secciones.ediciones }}</h2>
-  <p class="p-bio" style="margin-bottom: 40px">{{ L.adquirir.ediciones_intro }}</p>
+  <p class="p-bio">{{ L.adquirir.ediciones_intro }}</p>
   <div class="ediciones">
     {%- for e in ediciones %}
     {% include edicion-card.html e=e %}
