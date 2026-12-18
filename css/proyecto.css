@@ -224,6 +224,11 @@
 .edicion-desc { font-size: 15px; font-weight: 300; line-height: 1.7; color: var(--grey1); }
 .edicion-estado { font-size: 10px; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--grey2); }
 .edicion--agotada .edicion-img img { opacity: .45; }
+.edicion-thumbs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; margin-top: -4px; }
+.edicion-thumb { flex: 0 0 auto; width: 56px; height: 56px; padding: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); cursor: pointer; opacity: .6; transition: opacity .2s, border-color .2s; }
+.edicion-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.edicion-thumb:hover, .edicion-thumb:focus-visible { opacity: 1; }
+.edicion-thumb.is-activa { opacity: 1; border-color: var(--white); }
 .p-header .btn-principal { margin-top: 8px; }
 
 /* ── Preguntas y respuestas (/info/) ── */
