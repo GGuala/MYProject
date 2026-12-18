@@ -1,3 +1,5 @@
+{%- comment -%} Los textos de interfaz (L), el idioma y la ruta base se definen acá: el contenido de la página se arma antes que el layout y no los hereda. {%- endcomment -%}
+{%- include idioma.html -%}
 {%- assign originales = site.proyectos | where: "adquirible", true | sort: "orden" -%}
 {%- assign ediciones = site.ediciones | sort: "orden" -%}
 {%- assign k_medios = "medios" | append: sfx -%}

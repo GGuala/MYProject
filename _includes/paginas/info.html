@@ -1,3 +1,5 @@
+{%- comment -%} Los textos de interfaz (L), el idioma y la ruta base se definen acá: el contenido de la página se arma antes que el layout y no los hereda. {%- endcomment -%}
+{%- include idioma.html -%}
 {%- assign a = site.data.artista -%}
 <header class="p-header">
   <a href="{{ base }}/" class="p-volver">
