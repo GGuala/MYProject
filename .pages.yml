@@ -357,8 +357,24 @@ content:
     label: Obra de la que nace (nombre del archivo, ej. ethos)
     type: string
   - name: imagen
-    label: Imagen
+    label: Imagen principal
     type: image
+  - name: galeria
+    label: Más imágenes del producto (opcional)
+    description: Fotos extra de la edición (detalle, enmarcada, en pared, embalaje). Se ven como miniaturas debajo de la imagen principal; al tocarlas, reemplazan la principal.
+    type: object
+    list:
+      collapsible: true
+    fields:
+    - name: src
+      label: Imagen
+      type: image
+    - name: alt
+      label: Texto alternativo
+      type: string
+    - name: alt_en
+      label: Texto alternativo (EN)
+      type: string
   - name: descripcion
     label: Descripción corta
     type: text

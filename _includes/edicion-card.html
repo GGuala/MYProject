@@ -6,7 +6,17 @@
 {%- assign e_agotado = false -%}{%- if e.disponibilidad == "agotado" -%}{%- assign e_agotado = true -%}{%- endif -%}
 <article class="edicion{% if e_agotado %} edicion--agotada{% endif %}">
   {%- if e.imagen %}
-  <div class="edicion-img"><img src="{% include miniatura.html src=e.imagen %}" alt="{{ e_titulo | escape }}" loading="lazy" /></div>
+  <div class="edicion-img"><img class="edicion-principal" src="{% include miniatura.html src=e.imagen %}" alt="{{ e_titulo | escape }}" loading="lazy" /></div>
+  {%- if e.galeria and e.galeria.size > 0 %}
+  <div class="edicion-thumbs">
+    <button type="button" class="edicion-thumb is-activa" aria-pressed="true" data-src="{% include miniatura.html src=e.imagen %}" data-alt="{{ e_titulo | escape }}"><img src="{% include miniatura.html src=e.imagen %}" alt="" loading="lazy" /></button>
+    {%- for g in e.galeria %}{% if g.src %}
+    {%- capture g_alt -%}{% include t.html o=g c="alt" esc=true %}{%- endcapture -%}
+    {%- if g_alt == "" %}{% assign g_alt = e_titulo | escape %}{% endif %}
+    <button type="button" class="edicion-thumb" aria-pressed="false" data-src="{% include miniatura.html src=g.src %}" data-alt="{{ g_alt }}"><img src="{% include miniatura.html src=g.src %}" alt="" loading="lazy" /></button>
+    {%- endif %}{% endfor %}
+  </div>
+  {%- endif %}
   {%- endif %}
   <div class="edicion-info">
     {%- if e.tipo %}<span class="lbl">{{ L.tipos_edicion[e.tipo] | default: e.tipo }}</span>{% endif %}
