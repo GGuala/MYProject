@@ -8,18 +8,12 @@
   </a>
   <span class="lbl">{{ L.nav.adquirir | downcase }}</span>
   <h1 class="p-titulo">{{ L.adquirir.titulo }}</h1>
-  {%- capture _intro -%}{% include t.html o=site.data.paginas.adquirir c="intro" %}{%- endcapture %}
-  <p class="p-cv-linea">{{ _intro | strip | default: L.adquirir.intro }}</p>
-  <a class="btn-principal" href="{% include mailto.html asunto=L.adquirir.asunto_general que=L.adquirir.mail_general %}">
-    {{ L.adquirir.boton }}
-    <svg class="btn-flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
-  </a>
 </header>
 
 {%- if originales.size > 0 %}
 <section class="p-modulo">
   <h2 class="p-label">{{ L.secciones.obra_original }}</h2>
-  <div class="relacionados">
+  <div class="relacionados relacionados--adquirir">
     {%- for p in originales %}
       {%- assign p_est = site.data.estados | where: "clave", p.estado | first -%}
       {%- assign p_primera = p.galeria | first -%}
@@ -31,7 +25,12 @@
         <span class="card-meta">{{ p.anios }}{% if p.ficha.tecnica %} · {% include t.html o=p.ficha c="tecnica" %}{% endif %}{% if p.ficha.medidas %} · {% include t.html o=p.ficha c="medidas" %}{% endif %}</span>
       </a>
       {%- capture asunto -%}{{ L.adquirir.asunto_consulta }} {{ p.titulo }}{%- endcapture -%}
-      <a class="card-consulta" href="{% include mailto.html asunto=asunto que=p.titulo %}">{{ L.adquirir.consultar }}</a>
+      <div class="card-accion">
+        <a class="btn-principal btn-card" href="{% include mailto.html asunto=asunto que=p.titulo %}">
+          {{ L.adquirir.consultar_obra }}
+          <svg class="btn-flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+        </a>
+      </div>
     </div>
     {%- endfor %}
   </div>
@@ -49,3 +48,12 @@
   </div>
 </section>
 {%- endif %}
+
+<section class="p-modulo adquirir-cierre">
+  {%- capture _intro -%}{% include t.html o=site.data.paginas.adquirir c="intro" %}{%- endcapture %}
+  <p class="p-bio">{{ _intro | strip | default: L.adquirir.intro }}</p>
+  <a class="btn-principal" href="{% include mailto.html asunto=L.adquirir.asunto_general que=L.adquirir.mail_general %}">
+    {{ L.adquirir.boton }}
+    <svg class="btn-flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+  </a>
+</section>
