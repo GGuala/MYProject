@@ -213,7 +213,7 @@
 
 /* adquirir: tarjetas de obra disponible y de ediciones */
 .card-link { display: flex; flex-direction: column; gap: 10px; color: var(--white); text-decoration: none; }
-.ediciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; }
+.ediciones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 24px; }
 .edicion { display: flex; flex-direction: column; gap: 16px; }
 .edicion-img { aspect-ratio: 4 / 5; background: var(--surface); overflow: hidden; border-radius: 20px; }
 .edicion-img { cursor: zoom-in; }
@@ -232,7 +232,14 @@
 .edicion-thumb.is-activa { opacity: 1; border-color: var(--white); }
 .p-header .btn-principal { margin-top: 8px; }
 /* tarjetas de Adquirir: mismo alto por fila, botón anclado abajo y alineado con el texto */
-.relacionados--adquirir { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; }
+.relacionados--adquirir { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px 24px; }
+/* Adquirir y ediciones: 3 columnas en escritorio, 2 en tableta, 1 en celular */
+@media (max-width: 900px) {
+  .ediciones, .relacionados--adquirir { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .ediciones, .relacionados--adquirir { grid-template-columns: minmax(0, 1fr); }
+}
 .relacionados--adquirir .card { gap: 16px; }
 .relacionados--adquirir .card-link { flex: 1; gap: 10px; }
 .relacionados--adquirir .card-img { border-radius: 20px; }
