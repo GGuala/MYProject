@@ -260,3 +260,22 @@
 
 /* Resumen de la obra (primera frase factual, para lectores y buscadores) */
 .p-resumen { max-width: 640px; margin: 28px 0 0; font-size: 17px; font-weight: 300; line-height: 1.8; color: var(--grey1); }
+
+/* ── Adquirir: página más ancha y compacta (solo páginas con "ancho: true") ── */
+.proyecto--ancho { max-width: 1280px; padding: 130px 32px 64px; }
+.proyecto--ancho .p-header { gap: 10px; margin-bottom: 28px; }
+.proyecto--ancho .p-volver { margin-bottom: 8px; min-height: 36px; }
+.proyecto--ancho .p-titulo { font-size: clamp(40px, 5vw, 64px); }
+.proyecto--ancho .p-modulo { padding: 36px 0; }
+.proyecto--ancho .p-label { margin-bottom: 20px; }
+.proyecto--ancho .p-bio { margin-bottom: 28px; font-size: 16px; line-height: 1.7; }
+.proyecto--ancho .ediciones,
+.proyecto--ancho .relacionados--adquirir { gap: 32px 20px; }
+.proyecto--ancho .edicion, .proyecto--ancho .relacionados--adquirir .card { gap: 12px; }
+.proyecto--ancho .edicion-info { gap: 8px; }
+.proyecto--ancho .card-accion { padding-top: 8px; }
+.proyecto--ancho .adquirir-cierre { gap: 4px; }
+@media (max-width: 900px) {
+  .proyecto--ancho { padding: 110px 20px 48px; }
+}
+
