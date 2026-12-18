@@ -32,10 +32,13 @@ jobs:
           python-version: "3.12"
 
       - name: Instalar herramientas de imagen
-        run: pip install pillow pillow-heif
+        run: pip install pillow pillow-heif pyyaml
 
       - name: Optimizar imágenes
         run: python scripts/optimizar_imagenes.py
+
+      - name: Avisar si hay imágenes que no existen
+        run: python scripts/chequear_imagenes.py
 
       - name: Crear páginas en español de cada proyecto
         run: python scripts/generar_paginas_es.py
