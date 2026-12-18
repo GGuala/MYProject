@@ -6,14 +6,14 @@
 {%- assign e_agotado = false -%}{%- if e.disponibilidad == "agotado" -%}{%- assign e_agotado = true -%}{%- endif -%}
 <article class="edicion{% if e_agotado %} edicion--agotada{% endif %}">
   {%- if e.imagen %}
-  <div class="edicion-img"><img class="edicion-principal" src="{% include miniatura.html src=e.imagen %}" alt="{{ e_titulo | escape }}" loading="lazy" /></div>
+  <div class="edicion-img" role="button" tabindex="0" aria-label="{{ L.ampliar }}" data-cerrar="{{ L.cerrar }}" data-ant="{{ L.anterior }}" data-sig="{{ L.siguiente }}" data-visor="{{ L.visor }}"><img class="edicion-principal" src="{% include miniatura.html src=e.imagen %}" data-full="{{ e.imagen }}" alt="{{ e_titulo | escape }}" loading="lazy" /></div>
   {%- if e.galeria and e.galeria.size > 0 %}
   <div class="edicion-thumbs">
-    <button type="button" class="edicion-thumb is-activa" aria-pressed="true" data-src="{% include miniatura.html src=e.imagen %}" data-alt="{{ e_titulo | escape }}"><img src="{% include miniatura.html src=e.imagen %}" alt="" loading="lazy" /></button>
+    <button type="button" class="edicion-thumb is-activa" aria-pressed="true" data-src="{% include miniatura.html src=e.imagen %}" data-full="{{ e.imagen }}" data-alt="{{ e_titulo | escape }}"><img src="{% include miniatura.html src=e.imagen %}" alt="" loading="lazy" /></button>
     {%- for g in e.galeria %}{% if g.src %}
     {%- capture g_alt -%}{% include t.html o=g c="alt" esc=true %}{%- endcapture -%}
     {%- if g_alt == "" %}{% assign g_alt = e_titulo | escape %}{% endif %}
-    <button type="button" class="edicion-thumb" aria-pressed="false" data-src="{% include miniatura.html src=g.src %}" data-alt="{{ g_alt }}"><img src="{% include miniatura.html src=g.src %}" alt="" loading="lazy" /></button>
+    <button type="button" class="edicion-thumb" aria-pressed="false" data-src="{% include miniatura.html src=g.src %}" data-full="{{ g.src }}" data-alt="{{ g_alt }}"><img src="{% include miniatura.html src=g.src %}" alt="" loading="lazy" /></button>
     {%- endif %}{% endfor %}
   </div>
   {%- endif %}
@@ -37,7 +37,7 @@
     <div class="card-accion">
       <a class="btn-principal btn-card" href="{% include mailto.html asunto=asunto que=que %}">
         {{ L.adquirir.pedir }}
-        <svg class="btn-flecha" width="18" height="12" viewBox="0 0 18 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
+        <svg class="btn-flecha" width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 6h16M11 1l5 5-5 5" stroke="currentColor" stroke-width="1.4" fill="none"/></svg>
       </a>
     </div>
     {%- endif %}
