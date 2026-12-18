@@ -188,11 +188,11 @@
 /* botón principal (brief): fondo blanco, flecha que se separa en hover */
 .btn-principal {
   display: inline-flex; align-items: center; gap: 12px; align-self: flex-start;
-  min-height: 48px; padding: 0 22px; margin-top: 12px;
+  min-height: 48px; padding: 0 22px; margin-top: 12px; line-height: 1;
   background: var(--white); color: var(--bg); border-radius: 10px;
   font-family: var(--sans); font-size: 15px; font-weight: 500; text-decoration: none;
 }
-.btn-flecha { transition: transform .4s ease; }
+.btn-flecha { display: block; flex: none; transition: transform .4s ease; }
 .btn-principal:hover .btn-flecha { transform: translateX(6px); }
 
 /* videos (YouTube / Vimeo) */
@@ -214,6 +214,7 @@
 .ediciones { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 48px 24px; }
 .edicion { display: flex; flex-direction: column; gap: 16px; }
 .edicion-img { aspect-ratio: 4 / 5; background: var(--surface); overflow: hidden; border-radius: 20px; }
+.edicion-img { cursor: zoom-in; }
 .edicion-img img { width: 100%; height: 100%; object-fit: cover; }
 .edicion-info { display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .edicion-titulo { font-family: var(--serif), Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.15; }
@@ -234,6 +235,11 @@
 .relacionados--adquirir .card-link { flex: 1; gap: 10px; }
 .relacionados--adquirir .card-img { border-radius: 20px; }
 .card-accion { margin-top: auto; padding-top: 14px; }
+/* ficha de la edición: etiqueta arriba, valor debajo, todo alineado a la izquierda */
+.edicion .ficha--mini { grid-template-columns: 1fr; gap: 0; }
+.edicion .ficha--mini dt { margin-top: 12px; }
+.edicion .ficha--mini dt:first-child { margin-top: 0; }
+.edicion .ficha--mini dd { margin-top: 2px; text-align: left; }
 .card-accion .btn-card { margin-top: 0; width: 100%; justify-content: space-between; }
 .adquirir-cierre { display: flex; flex-direction: column; gap: 8px; }
 .adquirir-cierre .p-bio { margin: 0; }
