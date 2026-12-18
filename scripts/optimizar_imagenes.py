@@ -4,7 +4,7 @@ Para cada foto subida (jpg, png, heic, tif...):
   - corrige la orientación y borra metadatos (incluida la ubicación GPS)
   - la convierte a webp, máximo 2400 px de lado      → foto.webp
   - genera una versión chica de 900 px para grillas   → foto-m.webp
-  - borra el original y actualiza las rutas en _proyectos/ y _registro/
+  - borra el original y actualiza las rutas en _proyectos/, _ediciones/, _registro/ y _data/
 
 Los webp que ya existen se achican si pasan de 2400 px y reciben su versión -m
 si les falta. Nada fuera de /img se toca, así las páginas viejas siguen igual.
@@ -25,7 +25,7 @@ except ImportError:  # sin soporte HEIC: el resto funciona igual
 
 RAIZ = Path(__file__).resolve().parent.parent
 IMG = RAIZ / "img"
-CONTENIDO = [RAIZ / "_proyectos", RAIZ / "_registro", RAIZ / "_data"]
+CONTENIDO = [RAIZ / "_proyectos", RAIZ / "_ediciones", RAIZ / "_registro", RAIZ / "_data"]
 ENTRADA = {".jpg", ".jpeg", ".png", ".heic", ".heif", ".tif", ".tiff", ".bmp"}
 GRANDE, CHICA, CALIDAD = 2400, 900, 82
 
