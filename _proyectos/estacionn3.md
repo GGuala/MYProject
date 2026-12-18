@@ -87,23 +87,23 @@ ficha:
   tipo_en: Spatial installation — immersive environment
 galeria:
   - tipo: obra
-    src: /img/EstacionN3.jpeg
+    src: /img/Registro Estacion N3/estacionn3.webp
     alt: "Mesa con la obra colectiva "
     alt_en: "Table with collectibe work of arts "
   - tipo: obra
-    src: /img/estacionn3-2.webp
+    src: /img/Registro Estacion N3/estacionn3-2.webp
     alt: Detalle de la mesa
     alt_en: Detaile of the table
     pie: Detalle de la mesa de la instalación
     pie_en: "Detail of the table "
   - tipo: obra
-    src: /img/WhatsApp Image 2026-12-14 at 11.50.51(1).jpeg
+    src: /img/whatsapp-image-2026-12-14-at-11-50-51-1-1.webp
     alt: Detalle de la instalación
     alt_en: Detaile of instalattion
     pie: Detalle de la instalación
     pie_en: Detail of installation
   - tipo: obra
-    src: /img/WhatsApp Image 2026-12-14 at 11.50.51(2).jpeg
+    src: /img/Registro Estacion N3/whatsapp-image-2026-12-14-at-11-50-51-2.webp
     alt: Lado de la obra
     alt_en: Side of the piece
     pie: Detalle de la instalación

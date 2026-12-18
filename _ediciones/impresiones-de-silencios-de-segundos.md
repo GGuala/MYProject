@@ -9,32 +9,32 @@ imagen: >-
 galeria:
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-1-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53-1.webp
     alt: Cuadro en escritorio de artísta
     alt_en: "Piece in the desck of artist "
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-3-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53-3.webp
     alt: Detalle de pieza
     alt_en: Detail of the piece
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-10-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53-10.webp
     alt: Pieza en contexto
     alt_en: "Piece in context "
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-5-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53-5.webp
     alt: Detalle de la pieza
     alt_en: Detail of the piece
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53.webp
     alt: Detalle de la pieza
     alt_en: Detail of the piece
   - src: >-
       /img/Productos/Cuadro de Silencios de
-      Segundos/whatsapp-image-2026-12-18-at-09-29-53-4-m.webp
+      Segundos/whatsapp-image-2026-12-18-at-09-29-53-4.webp
     alt: Detalle de la pieza
     alt_en: Detail of the piece
 medidas: "25x34 cm "
